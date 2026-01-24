@@ -7,7 +7,7 @@ Dispersion - многофункциональная библиотека-пол�
 <dependency>
     <groupId>com.github.ProGiple</groupId>
     <artifactId>Dispersion</artifactId>
-    <version>1.1</version>
+    <version>1.1.5</version>
 </dependency>
 
 <repository>
